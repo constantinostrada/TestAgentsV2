@@ -56,6 +56,19 @@ export interface FormState {
   data: Record<string, any>;
 }
 
+// Employee types
+export type EmployeeStatus = 'active' | 'inactive';
+
+export interface Employee {
+  id: string;
+  name: string;
+  email: string;
+  department: string;
+  position: string;
+  status: EmployeeStatus;
+  createdAt: string;
+}
+
 // Theme types
 export type Theme = 'light' | 'dark' | 'system';
 
