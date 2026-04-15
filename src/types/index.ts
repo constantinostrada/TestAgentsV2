@@ -1,3 +1,24 @@
+// Contact types
+export interface Contact {
+  id: string;
+  name: string;
+  email: string;
+  phone: string;
+  createdAt: string;
+}
+
+export interface ContactFormData {
+  name: string;
+  email: string;
+  phone: string;
+}
+
+export interface ContactFormErrors {
+  name?: string;
+  email?: string;
+  phone?: string;
+}
+
 // Common utility types
 export type Optional<T, K extends keyof T> = Omit<T, K> & Partial<Pick<T, K>>;
 export type RequiredKeys<T, K extends keyof T> = T & Required<Pick<T, K>>;
