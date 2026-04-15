@@ -50,12 +50,8 @@ export default function Home() {
             <Button href="/docs" variant="primary">
               Get Started
             </Button>
-            <Button 
-              href="https://github.com" 
-              variant="secondary"
-              external
-            >
-              View on GitHub
+            <Button href="/equipamiento" variant="secondary">
+              🖥️ Gestión de equipamiento
             </Button>
           </div>
         </div>
