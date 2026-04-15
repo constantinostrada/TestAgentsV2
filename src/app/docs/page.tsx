@@ -68,8 +68,8 @@ export default function DocsPage() {
                     Use clean import paths with configured aliases:
                   </p>
                   <div className="bg-gray-100 rounded p-4 font-mono text-sm">
-                    <div>import Button from '@/components/ui/Button'</div>
-                    <div>import { utils } from '@/lib/utils'</div>
+                    <div>{"import Button from '@/components/ui/Button'"}</div>
+                    <div>{"import { utils } from '@/lib/utils'"}</div>
                   </div>
                 </div>
               </div>
