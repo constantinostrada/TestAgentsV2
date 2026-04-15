@@ -1,3 +1,45 @@
+// Equipment management types
+export type EquipmentCategory =
+  | 'laptop'
+  | 'monitor'
+  | 'keyboard'
+  | 'mouse'
+  | 'headset'
+  | 'phone'
+  | 'tablet'
+  | 'other';
+
+export type EquipmentStatus = 'available' | 'assigned' | 'maintenance' | 'retired';
+
+export interface Equipment {
+  id: string;
+  name: string;
+  category: EquipmentCategory;
+  serialNumber: string;
+  brand: string;
+  model: string;
+  status: EquipmentStatus;
+  assignedToId: string | null;
+  notes?: string;
+  purchaseDate: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface Employee {
+  id: string;
+  name: string;
+  email: string;
+  department: string;
+  position: string;
+  avatar?: string;
+}
+
+export interface AssignEquipmentPayload {
+  equipmentId: string;
+  employeeId: string;
+}
+
 // Common utility types
 export type Optional<T, K extends keyof T> = Omit<T, K> & Partial<Pick<T, K>>;
 export type RequiredKeys<T, K extends keyof T> = T & Required<Pick<T, K>>;
