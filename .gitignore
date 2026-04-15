@@ -35,6 +35,11 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# Prisma
+generated/
+prisma/dev.db
+prisma/dev.db-journal
+
 # IDE
 .vscode
 .idea
